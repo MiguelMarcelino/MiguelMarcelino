@@ -21,8 +21,8 @@
 [![](https://img.shields.io/badge/-🧬%20My%20Website-000)](https://github.com/MiguelMarcelino/MiguelMarcelino.github.io)
 [![](https://img.shields.io/badge/-🐍%20Py2Many-000)](https://github.com/MiguelMarcelino/py2many)
 [![](https://img.shields.io/badge/-♨️%20Java2Many-000)](https://github.com/MiguelMarcelino/Java2Many)
-[![](https://img.shields.io/badge/-💰%20DivvyUp-000)]([https://github.com/MiguelMarcelino/divvyup](https://github.com/MiguelMarcelino/divvyup))
-[![](https://img.shields.io/badge/-📄%20stl2quote-000)]([https://github.com/MiguelMarcelino/stl2quote](https://github.com/MiguelMarcelino/stl2quote))
+[![](https://img.shields.io/badge/-💰%20DivvyUp-000)](https://github.com/MiguelMarcelino/divvyup)
+[![](https://img.shields.io/badge/-📄%20stl2quote-000)](https://github.com/MiguelMarcelino/stl2quote)
 [![](https://img.shields.io/badge/-📖%20Thoth-000)](https://github.com/MiguelMarcelino/Thoth)
 
 ### Some stats

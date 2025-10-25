@@ -25,8 +25,4 @@
 [![](https://img.shields.io/badge/-📄%20stl2quote-000)](https://github.com/MiguelMarcelino/stl2quote)
 [![](https://img.shields.io/badge/-📖%20Thoth-000)](https://github.com/MiguelMarcelino/Thoth)
 
-### Some stats
-<img height="350em" src="https://github-readme-stats.vercel.app/api?username=MiguelMarcelino&theme=tokyonight&show_icons=true&hide_border=true&count_private=true" />
-<!-- <img height="150em" src="https://github-readme-streak-stats.herokuapp.com/?user=MiguelMarcelino&theme=tokyonight&hide_border=true" /> -->
-
 <br/>

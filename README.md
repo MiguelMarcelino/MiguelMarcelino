@@ -2,10 +2,8 @@
 
 ### About Me
 
-- 💼 Been working as a Software Engineer for almost 3 years.
+- 💼 Been working as a Software Engineer for almost 4 years.
 - 🎓 I hold Master's degree in Computer Science and Engineering.
-- 🔭 Currently exploring 3d-printing.
-- 🌱 Recently started exploring Kotlin and Go. Also had a go with React.
 - ⚡ Always looking forward for outdoor activities.
 
 ### Languages
